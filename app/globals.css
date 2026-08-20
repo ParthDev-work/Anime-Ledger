@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ---- Base, ported from the design export's inline <style> ---- */
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    margin: 0;
+    background: theme("colors.paper");
+    color: theme("colors.ink");
+    font-family: theme("fontFamily.gothic");
+  }
+
+  a {
+    color: theme("colors.vermillion.DEFAULT");
+    text-decoration: none;
+  }
+
+  a:hover {
+    color: theme("colors.vermillion.hover");
+  }
+
+  ::selection {
+    background: theme("colors.vermillion.DEFAULT");
+    color: theme("colors.paper");
+  }
+}
+
+@layer components {
+  /* Nav / inline link hover, matches .lnk in the export */
+  .lnk {
+    position: relative;
+  }
+  .lnk:hover {
+    color: theme("colors.vermillion.DEFAULT");
+    cursor: pointer;
+  }
+
+  /* Fixed paper-grain / halftone overlay. Ported from the export, but without
+     mix-blend-mode: multiply — blending a fixed layer against scrolling content
+     forces a full recomposite every frame and makes scrolling janky. On the cream
+     paper the straight low-opacity grain reads almost identically. Promoted to its
+     own GPU layer so it never repaints on scroll. */
+  .paper-grain {
+    pointer-events: none;
+    position: fixed;
+    inset: 0;
+    z-index: 80;
+    opacity: 0.4;
+    transform: translateZ(0);
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.7' numOctaves='2'/><feColorMatrix type='saturate' values='0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)' opacity='0.09'/></svg>");
+  }
+
+  /* Blueprint grid used on map surfaces */
+  .blueprint {
+    background-image: linear-gradient(rgba(28, 24, 21, 0.1) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(28, 24, 21, 0.1) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+
+  /* Map pin teardrop — ported from the inline pin markup */
+  .map-pin {
+    width: 15px;
+    height: 15px;
+    background: theme("colors.vermillion.DEFAULT");
+    border: 1.5px solid theme("colors.ink");
+    border-radius: 50% 50% 50% 0;
+    transform: rotate(-45deg);
+  }
+}

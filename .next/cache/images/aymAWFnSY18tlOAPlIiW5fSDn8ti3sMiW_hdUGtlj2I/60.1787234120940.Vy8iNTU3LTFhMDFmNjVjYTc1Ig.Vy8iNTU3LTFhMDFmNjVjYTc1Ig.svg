@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360" preserveAspectRatio="xMidYMid slice" role="img" aria-hidden="true">
+  <rect width="480" height="360" fill="#e2d9c6"/>
+  <rect width="480" height="140" fill="#e9e0cd"/>
+  <!-- school building facade -->
+  <g fill="none" stroke="#1c1815" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M60 150 h360 v190 h-360 z" fill="#e2d9c6"/>
+    <!-- hip roof -->
+    <path d="M44 150 L100 112 h280 L436 150 Z" fill="#e9e0cd"/>
+    <!-- central entrance bay -->
+    <path d="M212 150 v190 M268 150 v190"/>
+    <path d="M212 112 L240 90 L268 112"/>
+    <path d="M228 300 h24 v40 h-24 z"/>
+    <!-- window rows -->
+    <path d="M60 196 h360 M60 250 h360"/>
+    <path d="M96 150 v46 M132 150 v46 M168 150 v46"/>
+    <path d="M312 150 v46 M348 150 v46 M384 150 v46"/>
+    <path d="M96 204 v46 M132 204 v46 M168 204 v46"/>
+    <path d="M312 204 v46 M348 204 v46 M384 204 v46"/>
+  </g>
+  <!-- music notes drifting from a window -->
+  <g fill="#c33a2b">
+    <circle cx="150" cy="176" r="6"/>
+    <rect x="154" y="150" width="3" height="26"/>
+    <circle cx="336" cy="228" r="6"/>
+    <rect x="340" y="204" width="3" height="24"/>
+    <circle cx="360" cy="230" r="6"/>
+    <rect x="364" y="206" width="3" height="24"/>
+    <path d="M343 204 h24 v4 h-24 z"/>
+  </g>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360" preserveAspectRatio="xMidYMid slice" role="img" aria-hidden="true">
+  <rect width="480" height="360" fill="#e2d9c6"/>
+  <rect width="480" height="168" fill="#e9e0cd"/>
+  <!-- sea -->
+  <rect y="150" width="480" height="52" fill="#24415c" opacity="0.16"/>
+  <g fill="none" stroke="#24415c" stroke-width="2" stroke-linecap="round">
+    <path d="M300 168 q18 -6 36 0 t36 0 t36 0"/>
+    <path d="M310 182 q18 -6 36 0 t36 0"/>
+  </g>
+  <g fill="none" stroke="#1c1815" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 150 H480" stroke-width="2"/>
+    <!-- rails converging to the crossing -->
+    <path d="M150 360 L252 205"/>
+    <path d="M330 360 L276 205"/>
+    <path d="M175 322 h150 M195 288 h108 M212 258 h74 M226 232 h46"/>
+    <!-- crossing signal pole -->
+    <path d="M74 150 V300"/>
+    <path d="M74 300 h-14 M74 300 h14"/>
+    <!-- barrier arm -->
+    <path d="M74 186 L156 214"/>
+  </g>
+  <!-- crossbuck + light -->
+  <g stroke="#c33a2b" stroke-width="4" stroke-linecap="round">
+    <path d="M56 138 L92 168 M92 138 L56 168"/>
+  </g>
+  <circle cx="74" cy="120" r="7" fill="#c33a2b"/>
+  <!-- train approaching on the right -->
+  <g fill="none" stroke="#1c1815" stroke-width="3" stroke-linejoin="round">
+    <path d="M300 210 h58 a8 8 0 0 1 8 8 v40 h-74 v-40 a8 8 0 0 1 8 -8 z"/>
+    <rect x="312" y="222" width="20" height="16" fill="#e9e0cd"/>
+    <rect x="340" y="222" width="18" height="16" fill="#e9e0cd"/>
+  </g>
+  <rect x="292" y="256" width="74" height="6" fill="#c33a2b"/>
+</svg>

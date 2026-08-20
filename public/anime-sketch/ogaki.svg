@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360" preserveAspectRatio="xMidYMid slice" role="img" aria-hidden="true">
+  <rect width="480" height="360" fill="#e2d9c6"/>
+  <rect width="480" height="200" fill="#e9e0cd"/>
+  <!-- water -->
+  <rect y="200" width="480" height="160" fill="#24415c" opacity="0.14"/>
+  <!-- arched bridge -->
+  <g fill="none" stroke="#1c1815" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M40 210 q200 -150 400 0" stroke-width="6"/>
+    <path d="M60 214 q180 -128 360 0"/>
+    <!-- railing posts -->
+    <path d="M96 190 v-30 M168 154 v-30 M240 140 v-30 M312 154 v-30 M384 190 v-30"/>
+    <path d="M96 160 q144 -40 288 0"/>
+  </g>
+  <!-- water lines -->
+  <g fill="none" stroke="#24415c" stroke-width="2" stroke-linecap="round" opacity="0.7">
+    <path d="M40 300 q40 -8 80 0 t80 0 t80 0 t80 0"/>
+    <path d="M60 332 q40 -8 80 0 t80 0 t80 0"/>
+  </g>
+  <!-- koi -->
+  <g fill="#c33a2b">
+    <path d="M210 276 q34 -20 68 0 q-34 20 -68 0 z"/>
+    <path d="M204 276 l-16 -10 v20 z"/>
+  </g>
+  <circle cx="262" cy="272" r="3" fill="#e2d9c6"/>
+</svg>
