@@ -1,31 +1,65 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360" preserveAspectRatio="xMidYMid slice" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="do-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#221f34"/>
+      <stop offset="0.6" stop-color="#3d3350"/>
+      <stop offset="1" stop-color="#6a4a52"/>
+    </linearGradient>
+    <radialGradient id="do-win" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffd884"/>
+      <stop offset="1" stop-color="#ffd884" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="do-wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cabfa4"/>
+      <stop offset="1" stop-color="#a89b78"/>
+    </linearGradient>
+    <linearGradient id="do-roof" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4a4038"/>
+      <stop offset="1" stop-color="#2f2823"/>
+    </linearGradient>
+  </defs>
+
   <rect width="480" height="360" fill="#e2d9c6"/>
-  <rect width="480" height="150" fill="#e9e0cd"/>
+  <rect width="480" height="360" fill="url(#do-sky)"/>
+  <circle cx="410" cy="60" r="20" fill="#f4e3b0" opacity="0.85"/>
+
   <!-- steam -->
-  <g fill="none" stroke="#a89c86" stroke-width="3" stroke-linecap="round" opacity="0.8">
-    <path d="M150 96 q-14 -18 0 -36 q14 -18 0 -36"/>
-    <path d="M330 96 q14 -18 0 -36 q-14 -18 0 -36"/>
-    <path d="M240 76 q-14 -18 0 -36 q14 -18 0 -36"/>
+  <g fill="none" stroke="#cfc7bd" stroke-width="3" stroke-linecap="round" opacity="0.5">
+    <path d="M150 92 q-14 -18 0 -36 q14 -18 0 -36"/>
+    <path d="M330 92 q14 -18 0 -36 q-14 -18 0 -36"/>
+    <path d="M240 72 q-14 -18 0 -36 q14 -18 0 -36"/>
   </g>
-  <!-- tiered bathhouse -->
-  <g fill="none" stroke="#1c1815" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <!-- base storey -->
-    <path d="M96 300 h288 v40 h-288 z" fill="#e2d9c6"/>
-    <path d="M120 254 h240 v46 h-240 z" fill="#e2d9c6"/>
-    <!-- big hip roof -->
-    <path d="M100 254 L150 214 h180 L380 254 Z" fill="#e9e0cd"/>
-    <!-- upper storey -->
-    <path d="M186 172 h108 v42 h-108 z" fill="#e2d9c6"/>
-    <path d="M172 172 L210 140 h60 L308 172 Z" fill="#e9e0cd"/>
-    <!-- turret (振鷺閣) -->
-    <path d="M222 108 h36 v32 h-36 z" fill="#e2d9c6"/>
-    <path d="M214 108 L240 86 L266 108 Z" fill="#e9e0cd"/>
-    <!-- windows -->
-    <path d="M150 268 h44 v22 h-44 z M226 268 h28 v22 h-28 z M286 268 h44 v22 h-44 z"/>
-    <path d="M204 182 h32 v20 h-32 z M244 182 h32 v20 h-32 z"/>
+
+  <!-- glows behind windows -->
+  <g>
+    <circle cx="172" cy="279" r="34" fill="url(#do-win)"/>
+    <circle cx="308" cy="279" r="34" fill="url(#do-win)"/>
+    <circle cx="240" cy="192" r="30" fill="url(#do-win)"/>
   </g>
-  <!-- red beacon on the turret -->
-  <rect x="232" y="116" width="16" height="16" fill="#c33a2b"/>
-  <!-- lanterns at the eaves -->
-  <g fill="#c33a2b"><circle cx="150" cy="322" r="8"/><circle cx="330" cy="322" r="8"/></g>
+
+  <g stroke="#1c1815" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M96 300 h288 v40 h-288 z" fill="url(#do-wall)"/>
+    <path d="M120 254 h240 v46 h-240 z" fill="url(#do-wall)"/>
+    <path d="M100 254 L150 214 h180 L380 254 Z" fill="url(#do-roof)"/>
+    <path d="M186 172 h108 v42 h-108 z" fill="url(#do-wall)"/>
+    <path d="M172 172 L210 140 h60 L308 172 Z" fill="url(#do-roof)"/>
+    <path d="M222 108 h36 v32 h-36 z" fill="url(#do-wall)"/>
+    <path d="M214 108 L240 86 L266 108 Z" fill="url(#do-roof)"/>
+  </g>
+  <!-- lit windows -->
+  <g fill="#ffcf6a">
+    <rect x="150" y="268" width="44" height="22"/>
+    <rect x="226" y="268" width="28" height="22"/>
+    <rect x="286" y="268" width="44" height="22"/>
+    <rect x="204" y="182" width="32" height="20"/>
+    <rect x="244" y="182" width="32" height="20"/>
+  </g>
+  <g fill="none" stroke="#8a6a20" stroke-width="1.5">
+    <path d="M172 268 v22 M240 268 v22 M308 268 v22 M220 182 v20 M260 182 v20"/>
+  </g>
+  <!-- red beacon -->
+  <rect x="232" y="114" width="16" height="18" fill="#e23b28"/>
+  <circle cx="240" cy="112" r="4" fill="#ffd0b0"/>
+  <!-- eave lanterns -->
+  <g fill="#e8642f"><circle cx="150" cy="322" r="8"/><circle cx="330" cy="322" r="8"/></g>
 </svg>

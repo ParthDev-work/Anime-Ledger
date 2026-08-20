@@ -5,8 +5,18 @@ import { SITE } from "@/components/site";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
+/**
+ * Resolve the canonical site URL for OG/metadata. Prefers an explicit
+ * NEXT_PUBLIC_SITE_URL, then Vercel's auto-injected VERCEL_URL, then localhost.
+ */
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL
+  ? process.env.NEXT_PUBLIC_SITE_URL
+  : process.env.VERCEL_URL
+    ? `https://${process.env.VERCEL_URL}`
+    : "http://localhost:3000";
+
 export const metadata: Metadata = {
-  metadataBase: new URL("https://location-scout.example"),
+  metadataBase: new URL(siteUrl),
   title: {
     default: `${SITE.name} ／ ${SITE.tagline}`,
     template: `%s ／ ${SITE.name}`,

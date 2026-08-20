@@ -1,34 +1,58 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360" preserveAspectRatio="xMidYMid slice" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="km-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bcd6df"/>
+      <stop offset="0.7" stop-color="#e7ddc2"/>
+      <stop offset="1" stop-color="#f0e4c4"/>
+    </linearGradient>
+    <linearGradient id="km-sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5f93a3"/>
+      <stop offset="1" stop-color="#2f5d6e"/>
+    </linearGradient>
+    <linearGradient id="km-ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cdc1a4"/>
+      <stop offset="1" stop-color="#b3a582"/>
+    </linearGradient>
+  </defs>
+
   <rect width="480" height="360" fill="#e2d9c6"/>
-  <rect width="480" height="168" fill="#e9e0cd"/>
+  <rect width="480" height="152" fill="url(#km-sky)"/>
+  <circle cx="120" cy="70" r="24" fill="#f6d99a"/>
+  <!-- distant headland -->
+  <path d="M0 150 q120 -30 210 -6 L210 152 L0 152 Z" fill="#7d93a0" opacity="0.55"/>
   <!-- sea -->
-  <rect y="150" width="480" height="52" fill="#24415c" opacity="0.16"/>
-  <g fill="none" stroke="#24415c" stroke-width="2" stroke-linecap="round">
-    <path d="M300 168 q18 -6 36 0 t36 0 t36 0"/>
-    <path d="M310 182 q18 -6 36 0 t36 0"/>
+  <rect y="150" width="480" height="56" fill="url(#km-sea)"/>
+  <g fill="none" stroke="#e9edf0" stroke-width="2" stroke-linecap="round" opacity="0.5">
+    <path d="M40 172 q18 -6 36 0 t36 0 t36 0 t36 0"/>
+    <path d="M300 190 q18 -6 36 0 t36 0 t36 0"/>
   </g>
+  <!-- foreground ground -->
+  <rect y="206" width="480" height="154" fill="url(#km-ground)"/>
+
   <g fill="none" stroke="#1c1815" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M0 150 H480" stroke-width="2"/>
+    <path d="M0 150 H480" stroke-width="2" stroke="#3a4a52"/>
     <!-- rails converging to the crossing -->
-    <path d="M150 360 L252 205"/>
-    <path d="M330 360 L276 205"/>
+    <path d="M150 360 L252 208"/>
+    <path d="M330 360 L276 208"/>
     <path d="M175 322 h150 M195 288 h108 M212 258 h74 M226 232 h46"/>
     <!-- crossing signal pole -->
     <path d="M74 150 V300"/>
     <path d="M74 300 h-14 M74 300 h14"/>
-    <!-- barrier arm -->
     <path d="M74 186 L156 214"/>
   </g>
   <!-- crossbuck + light -->
   <g stroke="#c33a2b" stroke-width="4" stroke-linecap="round">
     <path d="M56 138 L92 168 M92 138 L56 168"/>
   </g>
-  <circle cx="74" cy="120" r="7" fill="#c33a2b"/>
-  <!-- train approaching on the right -->
-  <g fill="none" stroke="#1c1815" stroke-width="3" stroke-linejoin="round">
-    <path d="M300 210 h58 a8 8 0 0 1 8 8 v40 h-74 v-40 a8 8 0 0 1 8 -8 z"/>
-    <rect x="312" y="222" width="20" height="16" fill="#e9e0cd"/>
-    <rect x="340" y="222" width="18" height="16" fill="#e9e0cd"/>
+  <circle cx="74" cy="118" r="8" fill="#e23b28"/>
+  <circle cx="70" cy="115" r="2.5" fill="#ffd9c0"/>
+  <!-- train -->
+  <g stroke="#1c1815" stroke-width="3" stroke-linejoin="round">
+    <path d="M300 208 h58 a8 8 0 0 1 8 8 v42 h-74 v-42 a8 8 0 0 1 8 -8 z" fill="#d8ccb0"/>
+    <rect x="312" y="220" width="20" height="16" fill="#9fc0cc"/>
+    <rect x="340" y="220" width="18" height="16" fill="#9fc0cc"/>
   </g>
-  <rect x="292" y="256" width="74" height="6" fill="#c33a2b"/>
+  <rect x="292" y="256" width="74" height="7" fill="#c33a2b"/>
+  <!-- pole shadow -->
+  <path d="M74 300 l40 12 -6 6 -40 -12 z" fill="#1c1815" opacity="0.12"/>
 </svg>

@@ -1,30 +1,55 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360" preserveAspectRatio="xMidYMid slice" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="ty-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a9c6d2"/>
+      <stop offset="1" stop-color="#ecdcb4"/>
+    </linearGradient>
+    <linearGradient id="ty-wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d8ccae"/>
+      <stop offset="1" stop-color="#bdad88"/>
+    </linearGradient>
+    <linearGradient id="ty-roof" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7a5f4a"/>
+      <stop offset="1" stop-color="#5a4536"/>
+    </linearGradient>
+    <radialGradient id="ty-win" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffe6a8"/>
+      <stop offset="1" stop-color="#ffe6a8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
   <rect width="480" height="360" fill="#e2d9c6"/>
-  <rect width="480" height="140" fill="#e9e0cd"/>
-  <!-- school building facade -->
-  <g fill="none" stroke="#1c1815" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M60 150 h360 v190 h-360 z" fill="#e2d9c6"/>
-    <!-- hip roof -->
-    <path d="M44 150 L100 112 h280 L436 150 Z" fill="#e9e0cd"/>
-    <!-- central entrance bay -->
-    <path d="M212 150 v190 M268 150 v190"/>
-    <path d="M212 112 L240 90 L268 112"/>
-    <path d="M228 300 h24 v40 h-24 z"/>
-    <!-- window rows -->
-    <path d="M60 196 h360 M60 250 h360"/>
-    <path d="M96 150 v46 M132 150 v46 M168 150 v46"/>
-    <path d="M312 150 v46 M348 150 v46 M384 150 v46"/>
-    <path d="M96 204 v46 M132 204 v46 M168 204 v46"/>
-    <path d="M312 204 v46 M348 204 v46 M384 204 v46"/>
+  <rect width="480" height="150" fill="url(#ty-sky)"/>
+  <circle cx="404" cy="60" r="22" fill="#f6d99a"/>
+
+  <!-- building -->
+  <path d="M60 150 h360 v190 h-360 z" fill="url(#ty-wall)"/>
+  <path d="M44 150 L100 108 h280 L436 150 Z" fill="url(#ty-roof)"/>
+  <path d="M212 108 L240 86 L268 108 L268 150 L212 150 Z" fill="url(#ty-roof)"/>
+  <!-- warm window glows -->
+  <g>
+    <circle cx="150" cy="176" r="22" fill="url(#ty-win)"/>
+    <circle cx="330" cy="228" r="22" fill="url(#ty-win)"/>
   </g>
-  <!-- music notes drifting from a window -->
+  <g fill="#f4dca0">
+    <rect x="82" y="160" width="28" height="34"/><rect x="118" y="160" width="28" height="34"/><rect x="154" y="160" width="28" height="34"/>
+    <rect x="298" y="160" width="28" height="34"/><rect x="334" y="160" width="28" height="34"/><rect x="370" y="160" width="28" height="34"/>
+    <rect x="82" y="214" width="28" height="34"/><rect x="118" y="214" width="28" height="34"/><rect x="154" y="214" width="28" height="34"/>
+    <rect x="298" y="214" width="28" height="34"/><rect x="334" y="214" width="28" height="34"/><rect x="370" y="214" width="28" height="34"/>
+  </g>
+  <g fill="none" stroke="#1c1815" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M60 150 h360 v190 h-360 z"/>
+    <path d="M212 150 v190 M268 150 v190"/>
+    <path d="M228 300 h24 v40 h-24 z" fill="#3a3026"/>
+    <path d="M60 196 h360 M60 250 h360"/>
+    <path d="M96 150 v46 M132 150 v46 M168 150 v46 M312 150 v46 M348 150 v46 M384 150 v46"/>
+    <path d="M96 204 v46 M132 204 v46 M168 204 v46 M312 204 v46 M348 204 v46 M384 204 v46"/>
+  </g>
+  <!-- music notes -->
   <g fill="#c33a2b">
-    <circle cx="150" cy="176" r="6"/>
-    <rect x="154" y="150" width="3" height="26"/>
-    <circle cx="336" cy="228" r="6"/>
-    <rect x="340" y="204" width="3" height="24"/>
-    <circle cx="360" cy="230" r="6"/>
-    <rect x="364" y="206" width="3" height="24"/>
-    <path d="M343 204 h24 v4 h-24 z"/>
+    <circle cx="150" cy="176" r="6"/><rect x="154" y="150" width="3" height="26"/>
+    <circle cx="330" cy="228" r="6"/><rect x="334" y="204" width="3" height="24"/>
+    <circle cx="354" cy="230" r="6"/><rect x="358" y="206" width="3" height="24"/>
+    <path d="M337 204 h24 v4 h-24 z"/>
   </g>
 </svg>

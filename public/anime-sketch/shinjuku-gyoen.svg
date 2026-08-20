@@ -1,29 +1,52 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360" preserveAspectRatio="xMidYMid slice" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="gy-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c3c6bd"/>
+      <stop offset="1" stop-color="#dcd8c4"/>
+    </linearGradient>
+    <linearGradient id="gy-pond" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7d8f7e"/>
+      <stop offset="1" stop-color="#556b5b"/>
+    </linearGradient>
+    <linearGradient id="gy-tree" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6f7f52"/>
+      <stop offset="1" stop-color="#4f5d3a"/>
+    </linearGradient>
+  </defs>
+
   <rect width="480" height="360" fill="#e2d9c6"/>
-  <rect width="480" height="250" fill="#e9e0cd"/>
-  <!-- trees behind -->
-  <g fill="none" stroke="#1c1815" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M40 120 q40 -60 96 0 q30 40 -12 44 q-6 30 -36 8 q-40 14 -48 -20 q-30 -12 0 -32 z"/>
-    <path d="M356 128 q34 -52 84 0 q26 34 -10 40 q-6 26 -32 6 q-34 12 -42 -18 q-26 -12 0 -28 z"/>
+  <rect width="480" height="262" fill="url(#gy-sky)"/>
+
+  <!-- foliage masses -->
+  <g fill="url(#gy-tree)" stroke="#3f4a2f" stroke-width="2">
+    <path d="M20 130 q44 -66 104 -6 q32 42 -14 48 q-8 32 -40 8 q-42 16 -50 -22 q-32 -12 0 -36 z"/>
+    <path d="M352 138 q38 -58 92 -4 q28 36 -12 42 q-6 28 -34 6 q-36 12 -44 -18 q-28 -12 0 -30 z"/>
   </g>
-  <!-- gazebo (東屋) -->
+
+  <!-- gazebo -->
+  <path d="M180 156 L240 116 L300 156 Z" fill="#3a3630"/>
+  <path d="M240 116 L300 156 L240 150 Z" fill="#26231f"/>
   <g fill="none" stroke="#1c1815" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M180 158 L240 120 L300 158 Z" fill="#e2d9c6"/>
-    <path d="M172 158 h136"/>
-    <path d="M196 158 V250"/>
-    <path d="M284 158 V250"/>
-    <path d="M222 166 V250"/>
-    <path d="M258 166 V250"/>
-    <path d="M176 250 h128"/>
+    <path d="M172 156 h136"/>
+    <path d="M196 156 V252"/>
+    <path d="M284 156 V252"/>
+    <path d="M222 164 V252"/>
+    <path d="M258 164 V252"/>
+    <path d="M176 252 h128"/>
   </g>
+  <rect x="196" y="176" width="88" height="76" fill="#2c2a26" opacity="0.28"/>
+
   <!-- pond -->
-  <g fill="none" stroke="#24415c" stroke-width="2" stroke-linecap="round" opacity="0.8">
-    <path d="M40 286 q40 -8 80 0 t80 0 t80 0 t80 0"/>
-    <path d="M60 312 q40 -8 80 0 t80 0 t80 0"/>
-    <path d="M40 336 q40 -8 80 0 t80 0 t80 0 t80 0"/>
+  <rect y="262" width="480" height="98" fill="url(#gy-pond)"/>
+  <!-- gazebo reflection -->
+  <path d="M196 262 h88 v40 h-88 z" fill="#2c2a26" opacity="0.22"/>
+  <g fill="none" stroke="#c8d2c4" stroke-width="2" stroke-linecap="round" opacity="0.55">
+    <path d="M40 290 q40 -8 80 0 t80 0 t80 0 t80 0"/>
+    <path d="M60 322 q40 -8 80 0 t80 0 t80 0"/>
   </g>
+
   <!-- rain -->
-  <g stroke="#24415c" stroke-width="1.6" stroke-linecap="round" opacity="0.55">
-    <path d="M70 40 l-10 26 M120 20 l-10 26 M170 46 l-10 26 M330 26 l-10 26 M380 44 l-10 26 M430 22 l-10 26 M250 12 l-10 26 M300 60 l-10 26 M150 90 l-10 26 M400 96 l-10 26"/>
+  <g stroke="#e7e4d6" stroke-width="1.6" stroke-linecap="round" opacity="0.6">
+    <path d="M70 30 l-12 34 M120 12 l-12 34 M170 40 l-12 34 M230 8 l-12 34 M300 54 l-12 34 M330 20 l-12 34 M380 42 l-12 34 M430 16 l-12 34 M150 92 l-12 34 M400 96 l-12 34 M250 108 l-12 34"/>
   </g>
 </svg>

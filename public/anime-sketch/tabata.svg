@@ -1,36 +1,60 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360" preserveAspectRatio="xMidYMid slice" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="tb-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eec982"/>
+      <stop offset="1" stop-color="#f2e2bc"/>
+    </linearGradient>
+    <linearGradient id="tb-lwall" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#9a8b6c"/>
+      <stop offset="1" stop-color="#c4b48e"/>
+    </linearGradient>
+    <linearGradient id="tb-rwall" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#8d7f62"/>
+      <stop offset="1" stop-color="#b8a883"/>
+    </linearGradient>
+    <radialGradient id="tb-vm" cx="0.5" cy="0.4" r="0.7">
+      <stop offset="0" stop-color="#ffe6a0"/>
+      <stop offset="1" stop-color="#ffe6a0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
   <rect width="480" height="360" fill="#e2d9c6"/>
-  <rect width="480" height="360" fill="#e9e0cd"/>
-  <rect y="150" width="480" height="210" fill="#e2d9c6"/>
-  <!-- receding street -->
+  <rect width="480" height="360" fill="url(#tb-sky)"/>
+  <!-- road -->
+  <path d="M150 158 L330 158 L480 360 L0 360 Z" fill="#c9bd9f"/>
+  <!-- left block -->
+  <path d="M0 120 L150 158 V360 H0 Z" fill="url(#tb-lwall)"/>
+  <!-- right block -->
+  <path d="M480 120 L330 158 V360 H480 Z" fill="url(#tb-rwall)"/>
+
   <g fill="none" stroke="#1c1815" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <!-- left buildings -->
     <path d="M0 120 L150 158 V360"/>
     <path d="M0 250 L150 250 M0 190 L150 210"/>
     <path d="M60 138 v206 M110 150 v210"/>
-    <!-- right buildings -->
     <path d="M480 120 L330 158 V360"/>
     <path d="M480 250 L330 250 M480 190 L330 210"/>
     <path d="M420 138 v206 M370 150 v210"/>
-    <!-- road center lines -->
     <path d="M240 360 L240 168"/>
     <path d="M210 360 L236 220 M270 360 L244 220"/>
-    <!-- utility pole -->
     <path d="M300 130 V300 M286 150 h28 M290 176 h20"/>
   </g>
-  <!-- power lines -->
+  <!-- windows catching light -->
+  <g fill="#f4d59a" opacity="0.85">
+    <rect x="20" y="196" width="24" height="18"/><rect x="70" y="210" width="24" height="18"/>
+    <rect x="436" y="196" width="24" height="18"/><rect x="386" y="210" width="24" height="18"/>
+  </g>
   <g stroke="#1c1815" stroke-width="1.4" opacity="0.7">
     <path d="M300 150 L150 132 M300 150 L470 128"/>
   </g>
-  <!-- vending machine -->
+
+  <!-- vending machine with glow -->
+  <circle cx="185" cy="288" r="80" fill="url(#tb-vm)"/>
   <g stroke="#1c1815" stroke-width="3" stroke-linejoin="round">
-    <rect x="150" y="238" width="70" height="110" fill="#c33a2b"/>
-    <rect x="160" y="250" width="50" height="40" fill="#e9e0cd"/>
-    <g fill="#e9e0cd">
-      <rect x="160" y="298" width="14" height="18"/>
-      <rect x="178" y="298" width="14" height="18"/>
-      <rect x="196" y="298" width="14" height="18"/>
+    <rect x="150" y="238" width="70" height="110" fill="#d43b28"/>
+    <rect x="160" y="250" width="50" height="40" fill="#ffe07a"/>
+    <g fill="#ffe07a">
+      <rect x="160" y="298" width="14" height="18"/><rect x="178" y="298" width="14" height="18"/><rect x="196" y="298" width="14" height="18"/>
     </g>
-    <rect x="160" y="324" width="50" height="8" fill="#e9e0cd"/>
+    <rect x="160" y="324" width="50" height="8" fill="#ffe07a"/>
   </g>
 </svg>
