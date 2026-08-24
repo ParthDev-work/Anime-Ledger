@@ -100,6 +100,7 @@ export default function HomePage() {
                 alt={featured.animeImageAlt}
                 className="h-full w-full"
                 sizes="(max-width: 768px) 100vw, 460px"
+                priority
               />
               <div className="absolute bottom-0 right-0 border-l border-t border-ink bg-vermillion px-2.5 py-1 font-mono text-[10px] tracking-cap text-paper">
                 作中

@@ -21,7 +21,7 @@ function Seal({ size = 46 }: { size?: number }) {
 
 export default function Header() {
   return (
-    <header className="relative border-b-[3px] border-double border-ink bg-paper">
+    <header className="sticky top-0 z-40 border-b-[3px] border-double border-ink bg-paper">
       <div className="mx-auto flex max-w-shell items-stretch">
         {/* Logo */}
         <Link

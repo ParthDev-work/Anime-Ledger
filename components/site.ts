@@ -23,4 +23,6 @@ export const FOOTER_LINKS = [
   { label: "よくある質問", href: "/faq" },
   { label: "について", href: "/about" },
   { label: "お問い合わせ", href: "/contact" },
+  { label: "プライバシー", href: "/privacy" },
+  { label: "利用規約", href: "/terms" },
 ] as const;
